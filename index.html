@@ -299,31 +299,14 @@
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-2">
         <div>
           <h2 class="text-xl sm:text-2xl font-extrabold text-slate-800">Phần 2. Tự luận</h2>
-          <p id="essayIntroHint" class="text-xs sm:text-sm text-slate-500 mt-1">
-            Em hãy nhập câu trả lời của mình vào khung bên dưới. Gợi ý đáp án tự luận sẽ tự động mở sau khi em bấm <strong>"Nộp bài"</strong> ở Phần 1!
+          <p class="text-xs sm:text-sm text-slate-500 mt-1">
+            Em hãy nhập câu trả lời của mình vào khung bên dưới nhé!
           </p>
         </div>
-        <button id="toggleAllEssayBtn" onclick="toggleAllEssayAnswers()" class="hidden self-start sm:self-auto inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-sky-50 hover:bg-sky-100 text-sky-700 font-bold text-xs sm:text-sm border border-sky-200 transition shrink-0">
-          <span>💡</span>
-          <span id="toggleAllEssayText">Ẩn tất cả đáp án mẫu</span>
-        </button>
+        
       </div>
 
       <div id="essayQuestionsContainer" class="mt-6 space-y-6"></div>
-
-      <div class="mt-6 pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
-        <p id="essaySubmitStatus" class="text-xs sm:text-sm text-slate-500">
-          🔒 Đáp án gợi ý đang ẩn trong khi làm bài.
-        </p>
-        <div class="flex items-center gap-2.5 w-full sm:w-auto justify-end">
-          <button id="essayResetBtn" onclick="resetMcqQuiz()" class="hidden px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs sm:text-sm transition">
-            🔄 Làm lại từ đầu
-          </button>
-          <button id="essaySubmitBtn" onclick="submitMcqQuiz()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs sm:text-sm shadow-sm transition">
-            <span>Nộp bài &amp; Hiện đáp án tự luận</span>
-          </button>
-        </div>
-      </div>
     </section>
   </main>
 
@@ -770,23 +753,23 @@
       "essay": [
             {
                   "question": "Câu 29. Trong lúc truy cập một trang web tìm tài liệu học tập, Lan bất ngờ thấy xuất hiện một cửa sổ quảng cáo chứa hình ảnh phản cảm, bạo lực không phù hợp với lứa tuổi học sinh kèm lời mời gọi bấm vào xem tiếp. Em hãy nêu cách ứng xử hợp lí nhất giúp Lan xử lý tình huống này.",
-                  "sampleAnswer": "Lan tuyệt đối không bấm vào cửa sổ quảng cáo hay liên kết đó; nhanh chóng đóng cửa sổ quảng cáo hoặc thoát khỏi trang web không an toàn; đồng thời thông báo cho bố mẹ, thầy cô giáo để được hỗ trợ chặn trang web xấu."
+                  "sampleAnswer": ""
             },
             {
                   "question": "Câu 30. An mượn điện thoại của bố để tra cứu bài tập và thấy tài khoản mạng xã hội của bố vẫn đang đăng nhập sẵn. Lúc này có tin nhắn của đồng nghiệp bố gửi đến hỏi về công việc. Theo quy tắc ứng xử có văn hóa và tôn trọng quyền riêng tư trong môi trường số, An nên hành xử như thế nào? Vì sao?",
-                  "sampleAnswer": "An không nên mở đọc nội dung tin nhắn và không tự ý trả lời thay bố, mà cần mang điện thoại đưa ngay cho bố biết. Vì tin nhắn cá nhân thuộc quyền riêng tư của bố, việc tự ý xem hoặc trả lời khi chưa được phép là thiếu tôn trọng người khác và có thể làm sai lệch thông tin công việc."
+                  "sampleAnswer": ""
             },
             {
                   "question": "Câu 31. Trong phần bình luận dưới một bài viết thảo luận về bảo vệ môi trường trên mạng xã hội, có hai người dùng xảy ra tranh cãi gay gắt, dùng nhiều từ ngữ thô tục, xúc phạm nhau. Nếu muốn tham gia đóng góp ý kiến vào bài viết đó, em cần thực hiện những nguyên tắc giao tiếp nào để thể hiện ứng xử có văn hóa trên môi trường số?",
-                  "sampleAnswer": "Em cần giữ thái độ bình tĩnh, lịch sự, tôn trọng ý kiến của người khác; sử dụng ngôn từ chuẩn mực, rõ ràng, đúng chính tả; không dùng lời lẽ thô tục, công kích hay hùa theo cuộc cãi vã; chỉ tập trung đóng góp nội dung mang tính xây dựng về chủ đề bảo vệ môi trường."
+                  "sampleAnswer": ""
             },
             {
                   "question": "Câu 32. Gần đây, bạn Hùng thường xuyên bị một tài khoản ẩn danh trên mạng xã hội nhắn tin đe dọa, chửi bới và tung tin đồn xấu khiến Hùng rất lo lắng, sợ hãi nhưng lại giấu kín không dám nói với ai. Em hãy đưa ra 2 lời khuyên giúp Hùng xử lý đúng đắn tình huống bị bắt nạt qua mạng này.",
-                  "sampleAnswer": "(1) Không im lặng chịu đựng hay nhắn tin đôi co lại; hãy chụp ảnh màn hình lưu giữ bằng chứng rồi chặn (Block) và báo cáo (Report) tài khoản ẩn danh đó. (2) Chia sẻ ngay sự việc với bố mẹ, thầy cô giáo hoặc người thân đáng tin cậy để được bảo vệ và hỗ trợ kịp thời."
+                  "sampleAnswer": ""
             },
             {
                   "question": "Câu 33. Bài tập vận dụng thực tế. Xem nội dung kiến thức phần 2 (Công thức trong bảng tính) bài 7 SGK/35.",
-                  "sampleAnswer": "(Bài 7 – Tính toán tự động trên trang tính, SGK Tin học 7 trang 35): Nắm vững quy tắc nhập công thức bắt đầu bằng dấu '=', sử dụng địa chỉ ô tính (ví dụ: =A1+B1, =C2*D2) thay cho số liệu cụ thể để kết quả tự động cập nhật khi dữ liệu thay đổi, và thứ tự thực hiện các phép toán (+, -, *, /, ^, %)."
+                  "sampleAnswer": ""
             }
       ]
 };
@@ -1222,12 +1205,8 @@
       document.getElementById('submitMcqBtn').classList.add('hidden');
       document.getElementById('resetMcqBottomBtn').classList.remove('hidden');
 
-      quizData.essay.forEach((_, idx) => {
-        openEssayHints[idx] = true;
-      });
       renderMcqSection();
       renderQuestionNavGrid();
-      renderEssaySection();
       document.getElementById('resultSummaryBox').scrollIntoView({ behavior: 'smooth', block: 'center' });
       if (isAutoByTimer) {
         showToast("⏰ Hết giờ làm bài! Hệ thống đã tự động nộp bài.");
@@ -1254,19 +1233,6 @@
 
     function renderEssaySection() {
       const container = document.getElementById('essayQuestionsContainer');
-      const toggleAllBtn = document.getElementById('toggleAllEssayBtn');
-      const essaySubmitBtn = document.getElementById('essaySubmitBtn');
-      const essayResetBtn = document.getElementById('essayResetBtn');
-      const essayStatus = document.getElementById('essaySubmitStatus');
-
-      if (toggleAllBtn) toggleAllBtn.classList.toggle('hidden', !isMcqSubmitted);
-      if (essaySubmitBtn) essaySubmitBtn.classList.toggle('hidden', isMcqSubmitted);
-      if (essayResetBtn) essayResetBtn.classList.toggle('hidden', !isMcqSubmitted);
-      if (essayStatus) {
-        essayStatus.textContent = isMcqSubmitted
-          ? '✅ Đã nộp bài — gợi ý đáp án tự luận đã được mở để em đối chiếu.'
-          : '🔒 Đáp án gợi ý đang ẩn trong khi làm bài.';
-      }
 
       if (quizData.essay.length === 0) {
         container.innerHTML = `<p class="py-8 text-center text-slate-500">Chưa có câu hỏi tự luận nào.</p>`;
@@ -1275,7 +1241,7 @@
 
       container.innerHTML = quizData.essay.map((item, idx) => {
         const currentText = userEssayAnswers[idx] || "";
-        const isHintOpen = isMcqSubmitted && !!openEssayHints[idx];
+        const isHintOpen = !!openEssayHints[idx];
 
         return `
           <div class="p-5 sm:p-6 rounded-2xl border border-slate-200 bg-slate-50/40">
@@ -1296,38 +1262,13 @@
                 class="w-full p-3.5 rounded-xl border border-slate-300 bg-white text-sm sm:text-[15px] text-slate-800 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/15 transition"
               >${escapeHtml(currentText)}</textarea>
 
-              ${
-                isMcqSubmitted
-                  ? `<div class="flex items-center justify-between">
-                      <button
-                        onclick="toggleSingleEssayHint(${idx})"
-                        class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition ${
-                          isHintOpen
-                            ? 'bg-slate-200 text-slate-700 hover:bg-slate-300'
-                            : 'bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200'
-                        }"
-                      >
-                        <span>${isHintOpen ? '🙈 Ẩn gợi ý đáp án' : '💡 Xem gợi ý đáp án'}</span>
-                      </button>
-                    </div>`
-                  : ''
-              }
 
-              ${
-                isHintOpen
-                  ? `<div class="p-4 rounded-xl bg-emerald-50/90 border border-emerald-200 text-xs sm:text-sm text-emerald-950 whitespace-pre-line leading-relaxed animate-fade-in">
-                      <div class="font-extrabold text-emerald-800 mb-1">✨ Gợi ý đáp án chuẩn:</div>
-                      ${escapeHtml(item.sampleAnswer)}
-                    </div>`
-                  : ''
-              }
             </div>
           </div>
         `;
       }).join('');
 
-      const allOpen = quizData.essay.length > 0 && quizData.essay.every((_, idx) => !!openEssayHints[idx]);
-      document.getElementById('toggleAllEssayText').textContent = allOpen ? "Ẩn tất cả đáp án mẫu" : "Xem tất cả đáp án mẫu";
+
     }
 
     function handleEssayInput(idx, val) {
@@ -1339,13 +1280,11 @@
     }
 
     function toggleSingleEssayHint(idx) {
-      if (!isMcqSubmitted) return;
       openEssayHints[idx] = !openEssayHints[idx];
       renderEssaySection();
     }
 
     function toggleAllEssayAnswers() {
-      if (!isMcqSubmitted) return;
       const allOpen = quizData.essay.length > 0 && quizData.essay.every((_, idx) => !!openEssayHints[idx]);
       quizData.essay.forEach((_, idx) => {
         openEssayHints[idx] = !allOpen;
